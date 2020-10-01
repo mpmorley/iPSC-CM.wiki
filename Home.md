@@ -16,7 +16,7 @@ Step 1 of the MAGNet project is to git clone the MAGNet directory to your local 
     
 In bash:
     
-    git clone https://github.com/mpmorley/iPSC-CM    
+    git clone https://github.com/mpmorley/iPSC-CM.git    
     cd ~/iPSC-CM
 
 In R, set up the working directory and install the latest version of ExpressExtras package by entering the following code.
